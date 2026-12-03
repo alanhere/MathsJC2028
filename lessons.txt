@@ -162,7 +162,7 @@ homework: From the book, pages 456-457 questions 1 to 8.
 photos: 2026-11-23-1.jpg
 hidehomework: yes
 
-date: 2026-12-03
+date: 2026-11-26
 title: Mapping diagrams
 topic: Functions
 summary: today we looked at mapping diagrams for functions and the terminology used.
@@ -171,7 +171,7 @@ photos: 2026-12-03-1.jpg, 2026-12-03-2.jpg
 hidehomework: yes
 video: mapping diagram |https://www.youtube.com/watch?v=vpWHTxF7euo
 
-date: 2026-10-30
+date: 2026-11-27
 title: Function notation
 topic: Functions
 summary: Today we looked at what the two characteristics are required to be a function. We then looked at calculating specific outputs and inputs using f(x) notation.
