@@ -153,3 +153,11 @@ summary: We looked at solving word problems involving 3 sets.
 homework: From the book.Page 72 and 73. Questions 3 and 5.
 photos: 2026-11-12-2.jpg, 2026-11-12-3.jpg, 2026-11-12-4.jpg
 video: 3 set word problem | https://www.loom.com/share/8d3fa3a5712b4345a3b39ca5a21b6d63?sid=081d801d-09b7-49e9-a20e-b364cfb1a744
+
+date: 2026-11-23
+title: Intro to Functions
+topic: Functions
+summary: Today we looked at functions and input and output machines.
+homework: From the book, pages 456-457 questions 1 to 8.
+photos: 2026-11-23-1.jpg
+hidehomework: yes
