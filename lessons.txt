@@ -179,3 +179,13 @@ homework: In the book, page 464-466, questions 1 to 14, do the odd numbered ques
 photos: 2026-10-30-1.jpg, 2026-10-30-2.jpg, 2026-10-30-3.jpg, 2026-10-30-4.jpg
 hidehomework: yes
 video: Function notation | https://www.loom.com/share/815c9103a8de41f68408a5ec1be631a6?sid=9bb04327-5586-4a57-bbd3-30f83d7036a0
+
+date: 2026-12-03
+title: Area Perimeter of Rectangles and Triangles
+topic: Area
+summary: We looked at the formulae for area and perimeter of rectangles and used them in calculations. We looked at the formula for the triangle and used it in calculations.
+homework: Study for functions test on Friday
+photos: 2026-12-03-3.jpg, 2026-12-03-4.jpg, 2026-12-03-5.jpg
+hidehomework: yes
+video: Area perimeter of rectangle | https://www.youtube.com/watch?v=9HPWB8UX8GQ
+video: area of triangle | https://www.youtube.com/watch?v=6WsQH1cAYMM
