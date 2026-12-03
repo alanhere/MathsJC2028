@@ -161,3 +161,12 @@ summary: Today we looked at functions and input and output machines.
 homework: From the book, pages 456-457 questions 1 to 8.
 photos: 2026-11-23-1.jpg
 hidehomework: yes
+
+date: 2026-12-03
+title: Mapping diagrams
+topic: Functions
+summary: today we looked at mapping diagrams for functions and the terminology used.
+homework: From the book, do page 459-460 Questions 1 to 3.
+photos: 2026-12-03-1.jpg, 2026-12-03-2.jpg
+hidehomework: yes
+video: mapping diagram |https://www.youtube.com/watch?v=vpWHTxF7euo
