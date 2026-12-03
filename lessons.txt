@@ -170,3 +170,12 @@ homework: From the book, do page 459-460 Questions 1 to 3.
 photos: 2026-12-03-1.jpg, 2026-12-03-2.jpg
 hidehomework: yes
 video: mapping diagram |https://www.youtube.com/watch?v=vpWHTxF7euo
+
+date: 2026-10-30
+title: Function notation
+topic: Functions
+summary: Today we looked at what the two characteristics are required to be a function. We then looked at calculating specific outputs and inputs using f(x) notation.
+homework: In the book, page 464-466, questions 1 to 14, do the odd numbered questions.
+photos: 2026-10-30-1.jpg, 2026-10-30-2.jpg, 2026-10-30-3.jpg, 2026-10-30-4.jpg
+hidehomework: yes
+video: Function notation | https://www.loom.com/share/815c9103a8de41f68408a5ec1be631a6?sid=9bb04327-5586-4a57-bbd3-30f83d7036a0
