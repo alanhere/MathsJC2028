@@ -24,3 +24,17 @@ test: Factorisation | https://drive.google.com/file/d/19a-jI_rebGCd7kBUA23qtUJQx
 solutions : https://drive.google.com/file/d/1bDnFcVbjD-B7WbuoTjGh5OwJByodOakd/view?usp=share_link
 about: Highest common factor, grouping,difference of two squares and trinomials (quadratics)
 
+date: 2026-11-20
+title: November  test
+topic: Exam 
+test: November test  | https://drive.google.com/file/d/1JZBakQlOXrxlU9THfovXYC2qfPVoX4Gr/view?usp=share_link
+solutions : 
+about: Highest common factor, grouping,difference of two squares and trinomials (quadratics),inequalities, sets
+
+
+date: 2026-12-4
+title: Functions  test
+topic: functions 
+test: Functions  test  | https://docs.google.com/document/d/1dwiI7I1IdFWG_P_MhfNOwrWAtauhX750/edit?usp=sharing&ouid=109616309556045431109&rtpof=true&sd=true
+solutions : 
+about: characteristics of functions, mapping diagrams, function notation
