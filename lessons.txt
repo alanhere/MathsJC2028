@@ -181,3 +181,12 @@ photos: 2026-12-03-3.jpg, 2026-12-03-4.jpg, 2026-12-03-5.jpg
 hidehomework: yes
 video: Area perimeter of rectangle | https://www.youtube.com/watch?v=9HPWB8UX8GQ
 video: area of triangle | https://www.youtube.com/watch?v=6WsQH1cAYMM
+
+date: 2026-12-07
+title: Compound Shapes
+topic: Area
+summary: Today we looked at compound shapes and finding the areas.
+homework: Page 110. questions 8 9 10 12(i)
+photos: 2026-12-07-1.jpg
+hidehomework: yes
+video: Area of Compound Shapes | https://www.youtube.com/watch?v=7kp1xSIChNE
