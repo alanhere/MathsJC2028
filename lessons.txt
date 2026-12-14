@@ -190,3 +190,12 @@ homework: Page 110. questions 8 9 10 12(i)
 photos: 2026-12-07-1.jpg
 hidehomework: yes
 video: Area of Compound Shapes | https://www.youtube.com/watch?v=7kp1xSIChNE
+
+date: 2026-12-11
+title: Circles.
+topic: Area and Perimeter
+summary: Today we looked at the circle and learnt the different parts of it. We then calculated the area and circumference of circles.
+homework: ) Compare the questions on the test you got back today with your November exam and determine did you get similar questions incorrect. This will indicate you need to study and practice those questionsl
+photos: 2026-12-11-1.jpg, 2026-12-11-2.jpg, 2026-12-11-3.jpg, 2026-12-11-4.jpg, 2026-12-11-5.jpg, 2026-12-11-6.jpg, 2026-12-11-7.jpg, 2026-12-11-8.jpg, 2026-12-11-9.jpg, 2026-12-11-10.jpg, 2026-12-11-11.jpg, 2026-12-11-12.jpg, 2026-12-11-13.jpg, 2026-12-11-14.jpg, 2026-12-11-15.jpg, 2026-12-11-16.jpg, 2026-12-11-17.jpg, 2026-12-11-18.jpg, 2026-12-11-19.jpg, 2026-12-11-20.jpg, 2026-12-11-21.jpg, 2026-12-11-22.jpg, 2026-12-11-23.jpg, 2026-12-11-24.jpg, 2026-12-11-25.jpg
+hidehomework: yes
+video: Circumference and Area | https://www.youtube.com/watch?v=X3ZyTM78ygk
