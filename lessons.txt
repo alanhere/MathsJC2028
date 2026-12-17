@@ -207,3 +207,10 @@ summary: Today 1)we looked at composite shapes with circles. 2P We also looked a
 homework: Do questions 12, 13 15 and 19 from the questions handout.
 photos: 2026-12-17-1.jpg, 2026-12-17-2.jpg, 2026-12-17-3.jpg, 2026-12-17-4.jpg, 2026-12-17-5.jpg, 2026-12-17-6.jpg, 2026-12-17-7.jpg, 2026-12-17-8.jpg, 2026-12-17-9.jpg, 2026-12-17-10.jpg
 hidehomework: yes
+
+date: 2026-12-14
+title: Find Radius when given area/circumference
+topic: Area and Perimeter
+summary: Today we looked at problems, where the area and circumference were known and we had to work backwards to find the radius and diameter.
+homework: 1) Area = 200 cm^2 what is the radius 2) Area = 500 cm squared What is the radius 3) Area = 600 cm squared, what is the radius 4) Cicumference is 100 cm, what is the radius 5) Circumference is 200 cm what is the diameter.
+hidehomework: yes
