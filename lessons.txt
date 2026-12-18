@@ -214,3 +214,12 @@ topic: Area and Perimeter
 summary: Today we looked at problems, where the area and circumference were known and we had to work backwards to find the radius and diameter.
 homework: 1) Area = 200 cm^2 what is the radius 2) Area = 500 cm squared What is the radius 3) Area = 600 cm squared, what is the radius 4) Cicumference is 100 cm, what is the radius 5) Circumference is 200 cm what is the diameter.
 hidehomework: yes
+
+date: 2026-12-18
+title: Sector and Arc of a circle
+topic: Area and Perimeter
+summary: Today we looked at what an arc and sector of a circle are. We then looked at finding the perimeter and area of both a sector and arc of a circle.
+homework: Go over the examples we did in class
+photos: 2026-12-18-1.jpg, 2026-12-18-2.jpg, 2026-12-18-3.jpg
+hidehomework: yes
+video: arc and sector of a circle | https://youtu.be/Wcv0f5PpTv0?si=ICaRv6EbzuWj-jGj
